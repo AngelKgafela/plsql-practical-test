@@ -1,4 +1,3 @@
--- QUESTION 1
 CREATE TABLE EMPLOYEES (
     employee_id NUMBER,
     first_name VARCHAR2(50),
@@ -11,7 +10,7 @@ DESC EMPLOYEES;
 
 SELECT * FROM EMPLOYEES;
 
--- QUESTION 2
+
 INSERT INTO EMPLOYEES VALUES (1, 'Alice', 'Johnson', 'IT', 12000);
 INSERT INTO EMPLOYEES VALUES (2, 'Brian', 'Smith', 'HR', 9000);
 INSERT INTO EMPLOYEES VALUES (3, 'Cathy', 'Brown', 'Finance', 15000);
@@ -20,7 +19,7 @@ INSERT INTO EMPLOYEES VALUES (5, 'Eva', 'Taylor', 'Marketing', 11000);
 
 COMMIT;
 
--- QUESTION 3
+
 SET SERVEROUTPUT ON;
 
 DECLARE
@@ -41,7 +40,7 @@ BEGIN
 END;
 /
 
--- QUESTION 4
+
 CREATE OR REPLACE PROCEDURE check_employee_salary (
     p_employee_id IN NUMBER
 )
